@@ -1,6 +1,6 @@
 {
   "repo": "OpenMontage",
-  "path": "/data/data/com.termux/files/home/AIFT/OpenMontage",
+  "path": "${AIFT_WORKSPACE}/OpenMontage",
   "capabilities": [
     {
       "name": "status",
